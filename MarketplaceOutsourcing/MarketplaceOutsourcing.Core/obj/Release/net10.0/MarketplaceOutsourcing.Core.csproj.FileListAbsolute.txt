@@ -1,0 +1,12 @@
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Core\obj\Release\net10.0\MarketplaceOutsourcing.Core.GeneratedMSBuildEditorConfig.editorconfig
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Core\obj\Release\net10.0\MarketplaceOutsourcing.Core.AssemblyInfoInputs.cache
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Core\obj\Release\net10.0\MarketplaceOutsourcing.Core.AssemblyInfo.cs
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Core\obj\Release\net10.0\MarketplaceOutsourcing.Core.csproj.CoreCompileInputs.cache
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Core\obj\Release\net10.0\MarketplaceOutsourcing.Core.sourcelink.json
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Core\bin\Release\net10.0\MarketplaceOutsourcing.Core.deps.json
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Core\bin\Release\net10.0\MarketplaceOutsourcing.Core.dll
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Core\bin\Release\net10.0\MarketplaceOutsourcing.Core.pdb
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Core\obj\Release\net10.0\MarketplaceOutsourcing.Core.dll
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Core\obj\Release\net10.0\refint\MarketplaceOutsourcing.Core.dll
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Core\obj\Release\net10.0\MarketplaceOutsourcing.Core.pdb
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Core\obj\Release\net10.0\ref\MarketplaceOutsourcing.Core.dll

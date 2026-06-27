@@ -1,0 +1,6 @@
+@MarketplaceOutsourcing.API_HostAddress = http://localhost:5073
+
+GET {{MarketplaceOutsourcing.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

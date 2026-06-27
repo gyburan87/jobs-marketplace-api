@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "nHAHO0CojAs=",
+  "success": true,
+  "projectFilePath": "M:\\EBEB FILES\\Visual Studio 2026\\MarketplaceOutsourcing\\MarketplaceOutsourcing.Core\\MarketplaceOutsourcing.Core.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\User\\.nuget\\packages\\sqlitepclraw.lib.e_sqlite3\\2.1.11\\sqlitepclraw.lib.e_sqlite3.2.1.11.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'SQLitePCLRaw.lib.e_sqlite3' 2.1.11 has a known high severity vulnerability, https://github.com/advisories/GHSA-2m69-gcr7-jv3q",
+      "projectPath": "M:\\EBEB FILES\\Visual Studio 2026\\MarketplaceOutsourcing\\MarketplaceOutsourcing.Core\\MarketplaceOutsourcing.Core.csproj",
+      "warningLevel": 1,
+      "filePath": "M:\\EBEB FILES\\Visual Studio 2026\\MarketplaceOutsourcing\\MarketplaceOutsourcing.Core\\MarketplaceOutsourcing.Core.csproj",
+      "libraryId": "SQLitePCLRaw.lib.e_sqlite3",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

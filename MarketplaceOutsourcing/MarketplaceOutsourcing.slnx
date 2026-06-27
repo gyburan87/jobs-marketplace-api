@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MarketplaceOutsourcing.API/MarketplaceOutsourcing.API.csproj" />
+  <Project Path="MarketplaceOutsourcing.Core/MarketplaceOutsourcing.Core.csproj" />
+  <Project Path="MarketplaceOutsourcing.Data/MarketplaceOutsourcing.Data.csproj" />
+  <Project Path="MarketplaceOutsourcing.Tests/MarketplaceOutsourcing.Tests.csproj" />
+</Solution>

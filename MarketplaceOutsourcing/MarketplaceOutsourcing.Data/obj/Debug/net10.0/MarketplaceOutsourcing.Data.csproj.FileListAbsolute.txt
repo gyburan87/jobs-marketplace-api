@@ -1,0 +1,16 @@
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Data\bin\Debug\net10.0\MarketplaceOutsourcing.Data.deps.json
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Data\bin\Debug\net10.0\MarketplaceOutsourcing.Data.dll
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Data\bin\Debug\net10.0\MarketplaceOutsourcing.Data.pdb
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Data\bin\Debug\net10.0\MarketplaceOutsourcing.Core.dll
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Data\bin\Debug\net10.0\MarketplaceOutsourcing.Core.pdb
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Data\obj\Debug\net10.0\MarketplaceOutsourcing.Data.csproj.AssemblyReference.cache
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Data\obj\Debug\net10.0\MarketplaceOutsourcing.Data.GeneratedMSBuildEditorConfig.editorconfig
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Data\obj\Debug\net10.0\MarketplaceOutsourcing.Data.AssemblyInfoInputs.cache
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Data\obj\Debug\net10.0\MarketplaceOutsourcing.Data.AssemblyInfo.cs
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Data\obj\Debug\net10.0\MarketplaceOutsourcing.Data.csproj.CoreCompileInputs.cache
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Data\obj\Debug\net10.0\MarketplaceOutsourcing.Data.sourcelink.json
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Data\obj\Debug\net10.0\Marketpl.CE03D3BE.Up2Date
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Data\obj\Debug\net10.0\MarketplaceOutsourcing.Data.dll
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Data\obj\Debug\net10.0\refint\MarketplaceOutsourcing.Data.dll
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Data\obj\Debug\net10.0\MarketplaceOutsourcing.Data.pdb
+M:\EBEB FILES\Visual Studio 2026\AMCS Code\MarketplaceOutsourcing\MarketplaceOutsourcing.Data\obj\Debug\net10.0\ref\MarketplaceOutsourcing.Data.dll
